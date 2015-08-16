@@ -30,7 +30,7 @@ Johan Camilo Nino Jiménez
 
 <td>Usuario Git</td>
 
-<td><a target="_blank" href="https://github.com/jc.nino11@uniandes.edu.co">jc.nino11@uniandes.edu.co</a></td>
+<td><a target="_blank" href="https://github.com/jcnino11">jcnino11</a></td>
 
 </tr>
 
@@ -99,7 +99,7 @@ Pedro Fernando Gutiérrez Mesa
 
 <td>Usuario Git</td>
 
-<td><a target="_blank" href="https://github.com/fergutierrez55">fergutierrez55@gmail.com</a></td>
+<td><a target="_blank" href="https://github.com/fergutierrez55">fergutierrez55</a></td>
 
 </tr>
 
@@ -167,7 +167,7 @@ Ernesto Soto Meléndez
 
 <td>Usuario Git</td>
 
-<td><a target="_blank" href="https://github.com/e.soto162">e.soto162@uniandes.edu.co</a></td>
+<td><a target="_blank" href="https://github.com/esoto162">esoto162</a></td>
 
 </tr>
 
@@ -237,7 +237,7 @@ Luis Sebastián Talero Chacón
 
 <td>Usuario Git</td>
 
-<td><a target="_blank" href="https://github.com/lstalero">lstalero</a></td>
+<td><a target="_blank" href="https://github.com/lstalero21">lstalero21</a></td>
 
 </tr>
 
@@ -305,7 +305,7 @@ Edgar Yesid Camacho Zabala
 
 <td>Usuario Git</td>
 
-<td><a target="_blank" href="https://github.com/yedgar">yedgar@gmail.com</a></td>
+<td><a target="_blank" href="https://github.com/yedgar">yedgar</a></td>
 
 </tr>
 
