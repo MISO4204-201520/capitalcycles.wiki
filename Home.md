@@ -167,7 +167,7 @@ Ernesto Soto Meléndez
 
 <td>Usuario Git</td>
 
-<td><a target="_blank" href="https://github.com/esoto162">esoto162</a></td>
+<td><a target="_blank" href="https://github.com/sotomelendez">sotomelendez</a></td>
 
 </tr>
 
