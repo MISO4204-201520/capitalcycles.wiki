@@ -362,7 +362,7 @@ Líder arquitectura
 <tr>
 
 <td>- CycleTrip</td>
-
+<td>- CycleTrip</td>
 </tr>
 
 <tr>
