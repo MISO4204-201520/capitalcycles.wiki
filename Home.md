@@ -499,13 +499,4 @@ A continuación se presenta la propuesta de Lean Canvas hecho por nuestro grupo:
 
 #### Propuesta Negocio
 
-"La unica bici-comunidad interactiva en tu ciudad" con:
-
-- Sistema de puntaje por participacion canjeable por premios.  
- - Plataforma para ventas.  
- - Asistencia en ruta.  
- - Calidad en el proceso de compra y venta de artículos de bicicletas.  
- - Ver todas las rutas online sin desplazamientos.  
- - Mostrar desde su ubicación los talleres más cercanos para alquilar bicicletas
-
 
