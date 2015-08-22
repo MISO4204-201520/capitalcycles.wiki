@@ -31,7 +31,6 @@ Johan Camilo Nino Jiménez
 <td>Usuario Git</td>
 
 <td><a target="_blank" href="https://github.com/jcnino11">jcnino11</a></td>
-
 </tr>
 
 <tr>
@@ -468,4 +467,5 @@ A continuación se presenta la propuesta de Lean Canvas hecho por nuestro grupo:
 
 #### Propuesta Negocio
 
+<a target="_blank" href="https://docs.google.com/presentation/d/1ClMY08phhtvtFD2mb1ZA015iPpiLMNhAm2no6CkrBHQ/pub?start=false&loop=false&delayms=3000">Ver Presentación de Negocio</a>
 
