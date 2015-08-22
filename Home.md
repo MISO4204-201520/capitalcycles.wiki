@@ -85,7 +85,7 @@ Líder de grupo
 
 <tr>
 
-<td>Nombre</td>
+<td><img src="https://avatars2.githubusercontent.com/u/8924531?v=3&s=400"/></td>
 
 <td>
 
