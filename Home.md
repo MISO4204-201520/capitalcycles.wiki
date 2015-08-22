@@ -85,7 +85,7 @@ Líder de grupo
 
 <tr>
 
-<td><img src="https://avatars2.githubusercontent.com/u/8924531?v=3&s=400"/></td>
+<td><img src="https://avatars2.githubusercontent.com/u/8924531?v=3&s=400" style="border-radius: 5px;"/></td>
 
 <td>
 
@@ -291,7 +291,7 @@ Líder desarrollo productos
 
 <tr>
 
-<td><img src="https://avatars1.githubusercontent.com/u/3486066?v=3&amp;u=e57e4d0ce3ea66f70ac476fb6b46f243fb40e7ea&amp;s=140" /></td>
+<td><img src="https://avatars1.githubusercontent.com/u/3486066?v=3&amp;u=e57e4d0ce3ea66f70ac476fb6b46f243fb40e7ea&amp;s=140" style="border-radius: 5px;"/></td>
 
 <td>
 
