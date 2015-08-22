@@ -361,58 +361,27 @@ Líder arquitectura
 
 <tr>
 
-<td>- CycleTrip</td>
-<td>- CycleTrip</td>
+<td>CycleTrip</td>
+<td>
+Este producto le servirá  a cualquier usuario viajero, es decir, la aplicación podrá ser utilizado para un ciclista frecuente(por ejemplo una persona de oficina, un estudiante) como para un ciclista eventual (por ejemplo usuarios que salen los fines de semana).
+</td>
 </tr>
 
 <tr>
 
-<td>- CycleDelivery</td>
-
+<td>CycleDelivery</td>
+<td>
+Este producto le servirá  a una persona con un trabajo de mensajero para orientarse y calcular rutas óptimas teniendo encuenta los diferentes tipos de productos que va a entregar y las restricciones de tiempo que pueda tener.
+</td>
 </tr>
 
 <tr>
 
-<td>- CycleMarket</td>
-
+<td> CycleMarket</td>
+<td>
+Este producto le servirá  a un  usuario comprador o usuario vendedor para publicar y adquirir distintos productos dentro de una comunidad alrededor del ciclismo.
+</td>
 </tr>
-
-<tr>
-
-<td>- Administración de Historico de rutas para cada usuario</td>
-
-</tr>
-
-<tr>
-
-<td>- Administración de Talleres</td>
-
-</tr>
-
-<tr>
-
-<td>- Administración de alquiler de bicicletas</td>
-
-</tr>
-
-<tr>
-
-<td>- Administración de productos por usuario</td>
-
-</tr>
-
-<tr>
-
-<td>- Sistema de compra y ventas de productos</td>
-
-</tr>
-
-<tr>
-
-<td>- Creación de grupos de viaje</td>
-
-</tr>
-
 </tbody>
 
 </table>
