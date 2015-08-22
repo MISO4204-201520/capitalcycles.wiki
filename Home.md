@@ -361,19 +361,19 @@ Líder arquitectura
 
 <tr>
 
-<td>- Mecanísmo de Autenticación y Autorización de Usuarios</td>
+<td>- CycleTrip</td>
 
 </tr>
 
 <tr>
 
-<td>- Administración de Usuarios</td>
+<td>- CycleDelivery</td>
 
 </tr>
 
 <tr>
 
-<td>- Administración de rutas</td>
+<td>- CycleMarket</td>
 
 </tr>
 
