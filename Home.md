@@ -16,7 +16,7 @@ Nombre del proyecto: Capital Cycles
 
 <tr>
 
-<td><img src="https://avatars0.githubusercontent.com/u/13787006?v=3&s=400"/></td>
+<td><img src="https://avatars0.githubusercontent.com/u/13787006?v=3&s=400" width="140" height="140"/></td>
 
 <td>
 
