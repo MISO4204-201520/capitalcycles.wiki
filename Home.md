@@ -153,8 +153,7 @@ Líder administración de la configuración
 
 <tr>
 
-<td>Nombre</td>
-
+<td><img src="https://avatars2.githubusercontent.com/u/5234496?v=3&s=400" width="140" height="140"/></td>
 <td>
 
 Ernesto Soto Meléndez
