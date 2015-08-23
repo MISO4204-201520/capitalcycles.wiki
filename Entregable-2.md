@@ -1,1 +1,1 @@
-Ver Documento: Entregable 2
+Ver Documento:  <a href="https://docs.google.com/document/d/1ORLuTf6hUEbMTgJA1yxV1aP5vtcc_8HR5BTH7S-lkHQ/pub" target="_blank">Entregable 2</a>
