@@ -223,7 +223,7 @@ Líder de desarrollo de activos
 
 <tr>
 
-<td>Nombre</td>
+<td><img src="https://avatars3.githubusercontent.com/u/13784250?v=3&s=400" width="140" height="140"/></td>
 
 <td>
 
