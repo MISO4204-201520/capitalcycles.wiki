@@ -16,7 +16,7 @@ Nombre del proyecto: Capital Cycles
 
 <tr>
 
-<td>Nombre</td>
+<td><img src="https://avatars0.githubusercontent.com/u/13787006?v=3&s=400"/></td>
 
 <td>
 
@@ -30,7 +30,8 @@ Johan Camilo Nino Jiménez
 
 <td>Usuario Git</td>
 
-<td><a target="_blank" href="https://github.com/jcnino11">jcnino11</a></td>
+<td><a target="_blank" href="https://github.com/jcnino11">jcnino11</a>
+</td>
 </tr>
 
 <tr>
