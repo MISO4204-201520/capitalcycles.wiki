@@ -109,7 +109,7 @@ Pedro Fernando Gutiérrez Mesa
 
 <td>
 
-Ingeniero de Sistemas de la Universidad San Martin, estudiante de la Maestría de Ingeniera de Software en su tercer semestre. Tengo una experiencia de 20 años en aplicaciones de Core Bancario y Tarjeta de Crédito sobre plataforma IBM ISeries, AS400, RPG y DB2 . Trabajé en Visa Colombia durante 10 años, fui coordinador de desarrollo en Aguas de Cartagena durante cuatro años, fui consultor en Proyectos de Core Bancario en Centro América (Costa Rica, Honduras, Panamá) y actualmente trabajo para Scotibank Chile como consultor del sistema bancario IBS desde Bogotá.
+Ingeniero de Sistemas, estudiante de la Maestría de Ingeniera de Software en su tercer semestre. Tengo una experiencia de 20 años en aplicaciones de Core Bancario y Tarjeta de Crédito sobre plataforma IBM ISeries, AS400, RPG y DB2 . Trabajé en Visa Colombia durante 10 años, fui coordinador de desarrollo en Aguas de Cartagena durante cuatro años, fui consultor en Proyectos de Core Bancario en Centro América (Costa Rica, Honduras, Panamá) y actualmente trabajo para Scotibank Chile como consultor del sistema bancario IBS desde Bogotá.
 
 </td>
 
